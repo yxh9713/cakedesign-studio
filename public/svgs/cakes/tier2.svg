@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <!-- Shadow -->
+  <ellipse cx="100" cy="222" rx="65" ry="10" fill="#D4A574" opacity="0.3"/>
+  <!-- Bottom tier -->
+  <rect x="30" y="155" width="140" height="60" rx="4" fill="#F5E6D3"/>
+  <rect x="30" y="155" width="140" height="8" rx="4" fill="#E8C9A0"/>
+  <rect x="30" y="207" width="140" height="8" rx="4" fill="#E8C9A0"/>
+  <ellipse cx="100" cy="155" rx="70" ry="11" fill="#FFF8F0"/>
+  <!-- Bottom tier dots -->
+  <circle cx="58" cy="185" r="4" fill="#D4A574" opacity="0.7"/>
+  <circle cx="80" cy="180" r="3" fill="#C4927A" opacity="0.6"/>
+  <circle cx="100" cy="185" r="4" fill="#D4A574" opacity="0.7"/>
+  <circle cx="120" cy="180" r="3" fill="#C4927A" opacity="0.6"/>
+  <circle cx="142" cy="185" r="4" fill="#D4A574" opacity="0.7"/>
+  <!-- Top tier -->
+  <rect x="55" y="95" width="90" height="60" rx="4" fill="#FAF0E6"/>
+  <rect x="55" y="95" width="90" height="8" rx="4" fill="#EDD5B5"/>
+  <rect x="55" y="147" width="90" height="8" rx="4" fill="#EDD5B5"/>
+  <ellipse cx="100" cy="95" rx="45" ry="9" fill="#FFF8F0"/>
+  <!-- Top tier dots -->
+  <circle cx="75" cy="122" r="3" fill="#D4A574" opacity="0.7"/>
+  <circle cx="100" cy="118" r="3" fill="#C4927A" opacity="0.6"/>
+  <circle cx="125" cy="122" r="3" fill="#D4A574" opacity="0.7"/>
+  <!-- Topper flowers -->
+  <circle cx="92" cy="82" r="6" fill="#E8A0A0" opacity="0.8"/>
+  <circle cx="100" cy="78" r="5" fill="#C47A7A" opacity="0.7"/>
+  <circle cx="108" cy="82" r="6" fill="#E8A0A0" opacity="0.8"/>
+  <!-- Plate -->
+  <ellipse cx="100" cy="218" rx="75" ry="10" fill="#E8D5BC"/>
+  <ellipse cx="100" cy="218" rx="75" ry="6" fill="#F0E0C8"/>
+</svg>
