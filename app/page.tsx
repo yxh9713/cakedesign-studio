@@ -18,7 +18,7 @@ function CanvasNode({
   onSelect: () => void
   onChange: (attrs: Partial<CanvasElement>) => void
 }) {
-  const [image] = useImage(el.src)
+  const [image] = useImage(el.src);
   const shapeRef = useRef<Konva.Image>(null)
   const trRef = useRef<Konva.Transformer>(null)
 
